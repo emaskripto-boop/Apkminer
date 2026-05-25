@@ -1,0 +1,6 @@
+{
+  "name": "IDR Miner",
+  "description": "Aplikasi simulasi penambangan koin IDR dengan fitur dompet imigrasi dan sistem penarikan instan ke e-wallet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
